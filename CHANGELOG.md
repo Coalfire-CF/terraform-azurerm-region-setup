@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.0.1](https://github.com/Coalfire-CF/terraform-azurerm-region-setup/compare/v3.0.0...v3.0.1) (2026-12-08)
+
+
+### Miscellaneous
+
+* **deps:** bump the org-actions group across 1 directory with 7 updates ([#194](https://github.com/Coalfire-CF/terraform-azurerm-region-setup/issues/194)) ([a01b5f7](https://github.com/Coalfire-CF/terraform-azurerm-region-setup/commit/a01b5f7fd6a7f8d958d7b568415213ff471319d1))
+* **deps:** bump the org-actions group with 7 updates ([#195](https://github.com/Coalfire-CF/terraform-azurerm-region-setup/issues/195)) ([0305853](https://github.com/Coalfire-CF/terraform-azurerm-region-setup/commit/0305853f95d6b1adbb2b694568dd9f3129176842))
+
+
+### Documentation
+
+* wrap Markdown lines at 120 characters (Coalfire-CF/Actions[#375](https://github.com/Coalfire-CF/terraform-azurerm-region-setup/issues/375)) ([#190](https://github.com/Coalfire-CF/terraform-azurerm-region-setup/issues/190)) ([2d29403](https://github.com/Coalfire-CF/terraform-azurerm-region-setup/commit/2d29403b0b48289d2d4c25deb5e4c0694f5e9a4e))
+
 ## [3.0.0](https://github.com/Coalfire-CF/terraform-azurerm-region-setup/compare/v2.0.1...v3.0.0) (2026-10-22)
 
 

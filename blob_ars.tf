@@ -1,5 +1,5 @@
 module "ars_sa" {
-  source                     = "git::https://github.com/Coalfire-CF/terraform-azurerm-storage-account?ref=v3.0.0"
+  source                     = "git::https://github.com/Coalfire-CF/terraform-azurerm-storage-account?ref=v3.0.1"
   name                       = local.ars_storageaccount_name
   resource_group_name        = azurerm_resource_group.management.name
   location                   = var.location

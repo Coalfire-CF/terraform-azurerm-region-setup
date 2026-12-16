@@ -1,7 +1,7 @@
 # Storage for Azure Cloud Shell. Cloud Shell mounts an Azure Files share, so the
 # private endpoint targets the file subresource.
 module "cloudshell_sa" {
-  source                = "git::https://github.com/Coalfire-CF/terraform-azurerm-storage-account?ref=v3.0.0"
+  source                = "git::https://github.com/Coalfire-CF/terraform-azurerm-storage-account?ref=v3.0.1"
   name                  = local.cloudshell_storageaccount_name
   resource_group_name   = azurerm_resource_group.management.name
   location              = var.location
